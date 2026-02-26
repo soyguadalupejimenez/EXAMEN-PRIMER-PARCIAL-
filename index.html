@@ -1,11 +1,64 @@
 <!DOCTYPE html>
-<html>
+<html lang="es">
 <head>
-    <title>TESE Cloud Ready</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TESE Cloud-Ready</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            overflow: hidden;
+            text-align: center;
+        }
+        .container {
+            padding: 2rem;
+            border-radius: 20px;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            max-width: 80%;
+            animation: fadeIn 2s ease-in;
+        }
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            background: linear-gradient(to right, #00d2ff, #9adcfb);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        p {
+            font-size: 1.2rem;
+            color: #d1d1d1;
+        }
+        .loader {
+            border: 4px solid #f3f3f3;
+            border-top: 4px solid #00d2ff;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            animation: spin 2s linear infinite;
+            margin: 20px auto;
+        }
+        @keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+    </style>
 </head>
-<body style="text-align:center; font-family:Arial; margin-top:100px;">
-    <h1>Sistema de Inscripciones TESE</h1>
-    <h2>Próximamente en la Nube ☁️</h2>
-    <p>Estamos migrando para ofrecer un mejor servicio.</p>
+<body>
+    <div class="container">
+        <div class="loader"></div>
+        <h1>Sistema de Inscripciones TESE</h1>
+        <p>Próximamente en la Nube [cite: 10]</p>
+        <hr style="border: 0.5px solid #00d2ff; width: 50%; margin: 20px auto;">
+        <p style="font-size: 0.9rem;">Optimizando la arquitectura para evitar caídas semestrales. [cite: 6]</p>
+    </div>
 </body>
 </html>
